@@ -211,7 +211,7 @@ export default function Home() {
                   It takes exceptional builders with unwavering drive and vision to transform economies. This is especially true in frontier markets, where the challenges are as great as the opportunities. It's a long game, but those who persist end up building generational companies and changing the course of history.
                 </p>
                 <p className="text-gray-400 leading-relaxed mt-4">
-                  LAVA exists to back such builders. Find our portfolio companies here.
+                  LAVA exists to back such builders.
                 </p>
               </div>
             </div>
