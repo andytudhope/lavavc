@@ -194,14 +194,14 @@ export default function Home() {
               <div>
                 <h3 className="text-xl sm:text-2xl font-semibold mb-4 text-white">Simple Finance: The Eruption</h3>
                 <p className="text-gray-400 leading-relaxed">
-                  Africa has fertile soil: a median age of 19, a doubling population, and the world's fastest-growing economies. We leapfrogged landlines for mobile phones and traditional banking for mobile money ($1T/year in transactions). Stablecoins and associated infrastructure are now enabling people who have been systematically excluded uto access global markets.
+                  Africa has fertile soil: a median age of 19, a doubling population, and the world's fastest-growing economies. We leapfrogged landlines for mobile phones and traditional banking for mobile money ($1T/year in transactions). Stablecoins and associated infrastructure are now enabling people who have been systematically excluded to access global markets.
                 </p>
               </div>
 
               <div>
                 <h3 className="text-xl sm:text-2xl font-semibold mb-4 text-white">Trust Infrastructure: New Territories</h3>
                 <p className="text-gray-400 leading-relaxed">
-                  Part of the promise of Web3 is to eliminate unnecessary intermediaries. While some speak of how this can make the systems society runs on "trustless", we are interested in systems that are more "trustworthy". We think that cutting out counterparty risk, eliminating  colonialist bureaucracy, and helping people craft the tools to govern themselves represent an enormous and virtually unexplored opportunity.
+                  Part of the promise of Web3 is to eliminate unnecessary intermediaries. While some speak of how this can make the systems society runs on "trustless", we think it makes them more "trustworthy". We think that cutting out counterparty risk, eliminating  colonialist bureaucracy, and helping people craft the tools to govern themselves represents an enormous and virtually unexplored opportunity.
                 </p>
               </div>
 
